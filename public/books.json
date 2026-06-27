@@ -1,0 +1,110 @@
+[
+    {
+      "id": 1,
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "pages": 412,
+      "year": 1965,
+      "cover": "https://m.media-amazon.com/images/I/617wlUgxTJL._SL1493_.jpg",
+      "plot": "Paul Atreides arriva su Arrakis, pianeta desertico e unica fonte della Spezia, la sostanza più preziosa dell'universo. Tra intrighi politici, conflitti religiosi e destino personale, si ritrova al centro di una trasformazione che può cambiare per sempre l'equilibrio del potere."
+    },
+    {
+      "id": 2,
+      "title": "1984",
+      "author": "George Orwell",
+      "pages": 328,
+      "year": 1949,
+      "cover": "https://www.ibs.it/images/9780141036144_0_0_536_0_75.jpg",
+      "plot": "In Oceania, uno stato totalitario sorveglia ogni gesto e pensiero dei cittadini attraverso il Partito e il Grande Fratello. Winston Smith, soffocato dal controllo e dalla manipolazione della verità, tenta di conservare una propria identità interiore e un frammento di libertà."
+    },
+    {
+      "id": 3,
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "pages": 310,
+      "year": 1937,
+      "cover": "https://www.thebookdesigner.com/wp-content/uploads/2023/12/The-Hobbit-Book-Cover-Minimalistic-Dragon.png?channel=Organic&medium=Google%20-%20Search",
+      "plot": "Bilbo Baggins, hobbit abitudinario e riluttante all'avventura, viene trascinato da Gandalf e da una compagnia di nani in una spedizione per riconquistare un tesoro custodito dal drago Smaug. Il viaggio lo mette di fronte a prove, creature misteriose e a un coraggio che non sapeva di possedere."
+    },
+    {
+      "id": 4,
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "pages": 249,
+      "year": 1953,
+      "cover": "https://pictures.abebooks.com/inventory/30922154468.jpg",
+      "plot": "In un futuro in cui leggere è proibito, i pompieri non spengono incendi ma bruciano libri. Guy Montag, uno di loro, comincia a mettere in discussione il sistema e scopre che la cultura, il dubbio e la memoria possono essere più pericolosi del fuoco."
+    },
+    {
+      "id": 5,
+      "title": "Foundation",
+      "author": "Isaac Asimov",
+      "pages": 255,
+      "year": 1951,
+      "cover": "https://m.media-amazon.com/images/I/91ZYBjR+gYL._SL1500_.jpg",
+      "plot": "Lo scienziato Hari Seldon prevede con la psicostoria il crollo dell'Impero Galattico e secoli di barbarie. Per ridurre questa lunga decadenza, crea la Fondazione: un progetto immenso che punta a salvare il sapere umano e a guidare il futuro attraverso crisi decisive."
+    },
+    {
+      "id": 6,
+      "title": "Trainspotting",
+      "author": "Irvine Welsh",
+      "pages": 344,
+      "year": 1993,
+      "cover": "https://www.ibs.it/images/9788850257973_0_0_536_0_75.jpg",
+      "plot": "Nella Edimburgo più sporca e disperata, un gruppo di amici si muove tra eroina, apatia, euforia e autodistruzione. Il romanzo segue le loro voci in modo crudo e frammentato, mostrando una gioventù che rifiuta le regole del sistema ma finisce spesso travolta dai propri stessi eccessi."
+    },
+    {
+      "id": 7,
+      "title": "Viaggio al termine della notte",
+      "author": "Louis-Ferdinand Céline",
+      "pages": 528,
+      "year": 1932,
+      "cover": "https://m.media-amazon.com/images/I/71ZXZ8i-LqL._SL1500_.jpg",
+      "plot": "Ferdinand Bardamu attraversa guerra, colonialismo, miseria urbana e alienazione industriale in un viaggio che smonta ogni illusione sul progresso e sulla civiltà. Il romanzo è una discesa feroce e visionaria nella brutalità del Novecento e nella fragilità dell'essere umano."
+    },
+    {
+      "id": 8,
+      "title": "Queer",
+      "author": "William S. Burroughs",
+      "pages": 160,
+      "year": 1985,
+      "cover": "https://m.media-amazon.com/images/I/4176M+cEeSL._SY445_SX342_ML2_.jpg",
+      "plot": "Ambientato nel Messico degli anni Cinquanta, il romanzo segue Lee, uomo inquieto e disilluso, ossessionato da un desiderio amoroso che non riesce a controllare. Tra dipendenza, desiderio, solitudine e instabilità mentale, il libro costruisce un ritratto intimo e disturbante dell'identità e della dipendenza affettiva."
+    },
+    {
+      "id": 9,
+      "title": "Tutti i figli di Dio danzano",
+      "author": "Haruki Murakami",
+      "pages": 176,
+      "year": 2000,
+      "cover": "https://m.media-amazon.com/images/I/41wSp+Q3hrL._SY445_SX342_ML2_.jpg",
+      "plot": "In una Tokyo segnata dal terremoto di Kobe, i personaggi si muovono tra vuoti interiori, coincidenze e crisi identitarie. La storia lavora sui temi tipici di Murakami: smarrimento, spiritualità, solitudine e il bisogno di dare un senso a un mondo che sembra sfuggire continuamente."
+    },
+    {
+      "id": 10,
+      "title": "Gente di notte",
+      "author": "Poppy Z. Brite",
+      "pages": 320,
+      "year": 1992,
+      "cover": "https://media.anobii.com/covers/019335df7c2f5c72c2/300/476/1/paperback/png/1299616784",
+      "plot": "Tra locali notturni, desideri estremi e figure marginali, il romanzo costruisce un immaginario gotico, sensuale e decadente. Poppy Z. Brite mescola orrore, identità e attrazione per il lato oscuro, creando un'atmosfera notturna e febbrile in cui bellezza e distruzione convivono."
+    },
+    {
+      "id": 11,
+      "title": "Le montagne della follia",
+      "author": "H.P. Lovecraft",
+      "pages": 192,
+      "year": 1936,
+      "cover": "https://m.media-amazon.com/images/I/91Vwp-Gwr9L._SL1500_.jpg",
+      "plot": "Una spedizione scientifica in Antartide scopre rovine antichissime e tracce di civiltà non umane, molto più antiche dell'uomo. Il racconto trasforma l'esplorazione in un incubo cosmico, dove la conoscenza non libera ma distrugge e l'universo rivela la sua totale indifferenza verso l'essere umano."
+    },
+    {
+      "id": 12,
+      "title": "I racconti del terrore",
+      "author": "Edgar Allan Poe",
+      "pages": 384,
+      "year": 1845,
+      "cover": "https://m.media-amazon.com/images/I/61PQT4AJR3L._SL1500_.jpg",
+      "plot": "La raccolta riunisce alcuni dei testi più celebri di Poe, tra case infestate, colpe sepolte, follia, ossessioni e presenze che sembrano emergere dall'inconscio. Più che spaventare soltanto, questi racconti scavano nella psiche umana e mostrano quanto il terrore nasca spesso da dentro."
+    }
+  ]
